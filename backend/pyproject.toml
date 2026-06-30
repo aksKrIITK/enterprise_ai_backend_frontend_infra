@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-ai-backend"
+version = "0.1.0"
+description = "Backend for Enterprise AI Workspace (Aegis AI)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.30.1",
+    "pydantic>=2.7.4",
+    "pydantic-settings>=2.3.4",
+    "SQLAlchemy>=2.0.30",
+    "alembic>=1.13.1",
+    "asyncpg>=0.29.0",
+    "psycopg2-binary>=2.9.9",
+    "redis>=5.0.4",
+    "celery>=5.4.0",
+    "qdrant-client>=1.9.1",
+    "langchain>=0.2.5",
+    "langgraph>=0.0.69",
+    "openai>=1.35.3",
+    "google-generativeai>=0.7.0",
+    "PyJWT>=2.8.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-multipart>=0.0.9",
+    "loguru>=0.7.2"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.2",
+    "black>=24.4.2",
+    "flake8>=7.1.0",
+    "mypy>=1.10.0"
+]
